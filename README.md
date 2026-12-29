@@ -2,7 +2,7 @@
 
 # TMT Geo Spoofer
 
-**[دانلود آخرین نسخه / Download the latest version](https://github.com/mohammadsharifi73/TMT-Geo-Spoofer/releases/latest/download/tmt-geo-spoofer.zip)** · Chrome 120+
+**[دانلود آخرین نسخه / Download the latest version](https://github.com/mohammadsharifi73/TMT-Geo-Spoofer/releases/latest/download/tmt-geo-spoofer.zip)** · Chrome 120 or newer
 
 **[راهنمای فارسی](#fa)** · **[English guide](#en)**
 
@@ -86,7 +86,7 @@
 1. سایت را باز کنید و روی آیکون افزونه بزنید.
 2. در تب **کیل سوییچ** دکمهٔ بزرگ را روشن کنید.
 3. همهٔ زیردامنه‌های سایت هم محافظت می‌شوند.
-4. امتحان کنید: VPN را قطع کنید. سایت باید با پیام «سایت آفلاین است» قطع شود و با وصل شدن VPN برگردد.
+4. امتحان کنید: VPN را قطع کنید. اگر IP بدون VPN شما ایران باشد، سایت باید با پیام «سایت آفلاین است» قطع شود و با وصل شدن VPN برگردد.
 
 تا وقتی سایت باز است، IP حدود هر یک ثانیه بررسی می‌شود. برای برداشتن محافظت، همان دکمه را خاموش کنید.
 
@@ -324,7 +324,7 @@ A protected site opens only when your IP passes its rules. While the IP is unkno
 1. Open the site and click the extension's icon.
 2. In the **Kill Switch** tab, turn on the large button.
 3. All subdomains of the site are protected too.
-4. Test it: disconnect the VPN. The site should be cut with "Site is offline" and come back when the VPN does.
+4. Test it: disconnect the VPN. If your IP without it is Iranian, the site should be cut with "Site is offline" and come back when the VPN does.
 
 While the site is open, the IP is checked about once a second. To stop protecting it, turn the same button off.
 
